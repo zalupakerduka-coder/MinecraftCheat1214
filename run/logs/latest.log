@@ -1,0 +1,103 @@
+[19:32:28] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 1.21.4 with Fabric Loader 0.16.10
+[19:32:29] [main/INFO] (FabricLoader) Loading 50 mods:
+	- fabric-api 0.109.0+1.21.4
+	- fabric-api-base 0.4.51+8ca5486fb5
+	- fabric-api-lookup-api-v1 1.6.82+7feeb733b5
+	- fabric-biome-api-v1 15.0.2+f12498d0b5
+	- fabric-block-api-v1 1.0.29+7feeb733b5
+	- fabric-block-view-api-v2 1.0.17+7feeb733b5
+	- fabric-blockrenderlayer-v1 2.0.5+7feeb733b5
+	- fabric-client-tags-api-v1 1.1.25+7feeb733b5
+	- fabric-command-api-v1 1.2.59+f71b366fb5
+	- fabric-command-api-v2 2.2.38+e496eb15b5
+	- fabric-commands-v0 0.2.76+df3654b3b5
+	- fabric-content-registries-v0 9.1.10+7feeb733b5
+	- fabric-convention-tags-v1 2.1.4+7f945d5bb5
+	- fabric-convention-tags-v2 2.9.4+15afce79b5
+	- fabric-crash-report-info-v1 0.3.4+7feeb733b5
+	- fabric-data-attachment-api-v1 1.4.0+9aea556bb5
+	- fabric-data-generation-api-v1 22.0.3+8eedec25b5
+	- fabric-dimensions-v1 4.0.8+7feeb733b5
+	- fabric-entity-events-v1 2.0.9+60fccc76b5
+	- fabric-events-interaction-v0 3.0.3+334f9feeb5
+	- fabric-game-rule-api-v1 1.0.60+7feeb733b5
+	- fabric-gametest-api-v1 2.0.17+7feeb733b5
+	- fabric-item-api-v1 11.1.10+203e6b23b5
+	- fabric-item-group-api-v1 4.1.19+7feeb733b5
+	- fabric-key-binding-api-v1 1.0.54+7feeb733b5
+	- fabric-keybindings-v0 0.2.52+df3654b3b5
+	- fabric-lifecycle-events-v1 2.5.1+bf2a60ebb5
+	- fabric-loot-api-v2 3.0.29+3f89f5a5b5
+	- fabric-loot-api-v3 1.0.17+203e6b23b5
+	- fabric-message-api-v1 6.0.22+7feeb733b5
+	- fabric-networking-api-v1 4.3.6+7feeb733b5
+	- fabric-object-builder-api-v1 18.0.2+77a65688b5
+	- fabric-particles-v1 4.0.11+7feeb733b5
+	- fabric-recipe-api-v1 8.0.1+203e6b23b5
+	- fabric-registry-sync-v0 5.2.5+203e6b23b5
+	- fabric-rendering-data-attachment-v1 0.3.55+73761d2eb5
+	- fabric-rendering-fluids-v1 3.1.16+7feeb733b5
+	- fabric-rendering-v1 9.0.2+203e6b23b5
+	- fabric-resource-conditions-api-v1 5.0.11+203e6b23b5
+	- fabric-resource-loader-v0 3.0.8+203e6b23b5
+	- fabric-screen-api-v1 2.0.35+7feeb733b5
+	- fabric-screen-handler-api-v1 1.3.103+7feeb733b5
+	- fabric-sound-api-v1 1.0.30+7feeb733b5
+	- fabric-transfer-api-v1 5.4.4+7feeb733b5
+	- fabric-transitive-access-wideners-v1 6.2.0+105e1a95b5
+	- fabricloader 0.16.10
+	- java 21
+	- minecraft 1.21.4
+	- minecraft-cheat 1.0.0
+	- mixinextras 0.4.1
+[19:32:29] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/zalup/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/6a12aacc794f1078458433116e9ed42c1cc98096/sponge-mixin-0.15.4+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[19:32:29] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[19:32:29] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_21
+[19:32:31] [main/INFO] (FabricLoader/MixinExtras|Service) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[19:32:33] [Datafixer Bootstrap/INFO] (Minecraft) 243 Datafixer optimizations took 634 milliseconds
+[19:32:35] [main/ERROR] (FabricLoader/Mixin) Mixin apply for mod fabric-transfer-api-v1 failed fabric-transfer-api-v1.mixins.json:AbstractFurnaceBlockEntityMixin from mod fabric-transfer-api-v1 -> net.minecraft.block.entity.AbstractFurnaceBlockEntity: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow field field_11989 was not located in the target class net.minecraft.block.entity.AbstractFurnaceBlockEntity. Using refmap fabric-transfer-api-v1-refmap.json
+org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field field_11989 was not located in the target class net.minecraft.block.entity.AbstractFurnaceBlockEntity. Using refmap fabric-transfer-api-v1-refmap.json
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attachFields(MixinPreProcessorStandard.java:624) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:302) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:277) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1292) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:203) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:437) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:418) ~[sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:363) [sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:234) [sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClassBytes(MixinTransformer.java:202) [sponge-mixin-0.15.4+mixin.0.8.7.jar:0.15.4+mixin.0.8.7]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.getPostMixinClassByteArray(KnotClassDelegate.java:422) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.tryLoadClass(KnotClassDelegate.java:323) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.loadClass(KnotClassDelegate.java:218) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassLoader.loadClass(KnotClassLoader.java:119) [fabric-loader-0.16.10.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) [?:?]
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:1027) [?:?]
+	at java.base/java.security.SecureClassLoader.defineClass(SecureClassLoader.java:150) [?:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassLoader.defineClassFwd(KnotClassLoader.java:160) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.tryLoadClass(KnotClassDelegate.java:355) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassDelegate.loadClass(KnotClassDelegate.java:218) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClassLoader.loadClass(KnotClassLoader.java:119) [fabric-loader-0.16.10.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) [?:?]
+	at knot/net.minecraft.block.Blocks.<clinit>(Blocks.java:353) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.block.FireBlock.registerDefaultFlammables(FireBlock.java:336) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.Bootstrap.initialize(Bootstrap.java:55) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.client.main.Main.main(Main.java:139) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86) [dev-launch-injector-0.2.1+build.8.jar:?]
+[19:32:35] [main/WARN] (Minecraft) Failed to get system info for GL Caps
+java.lang.IllegalStateException: Rendersystem called from wrong thread
+	at knot/com.mojang.blaze3d.systems.RenderSystem.constructThreadException(RenderSystem.java:139) ~[minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/com.mojang.blaze3d.systems.RenderSystem.assertOnRenderThread(RenderSystem.java:134) ~[minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/com.mojang.blaze3d.systems.RenderSystem.getCapsString(RenderSystem.java:478) ~[minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.util.SystemDetails.addSection(SystemDetails.java:70) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.client.MinecraftClient.addSystemDetailsToCrashReport(MinecraftClient.java:2421) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.client.MinecraftClient.addSystemDetailsToCrashReport(MinecraftClient.java:2391) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at knot/net.minecraft.client.main.Main.main(Main.java:221) [minecraft-merged-c22ab19269-1.21.4-net.fabricmc.yarn.1_21_4.1.21.4+build.1-v2.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:480) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:74) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) [fabric-loader-0.16.10.jar:?]
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86) [dev-launch-injector-0.2.1+build.8.jar:?]

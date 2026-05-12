@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 1,
+    "id": "minecraft-cheat",
+    "version": "1.0.0",
+    "name": "Minecraft Cheat",
+    "description": "A custom cheat client for Minecraft.",
+    "authors": [
+        "YourName"
+    ],
+    "contact": {
+        "homepage": "",
+        "sources": ""
+    },
+    "license": "CC0-1.0",
+    "icon": "assets/minecraft-cheat/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.example.cheat.Client"
+        ]
+    },
+    "mixins": [
+        "mixins.minecraft-cheat.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.16.5",
+        "minecraft": "~1.21.1",
+        "java": ">=21",
+        "fabric-api": "*"
+    },
+    "suggests": {
+        "another-mod": "*"
+    }
+}
